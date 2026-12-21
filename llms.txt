@@ -1,6 +1,6 @@
 # Konawiri Digital
 
-> Website-Agentur für Unternehmen, Selbstständige, Vereine und Privatpersonen in ganz Deutschland. Sitz in Möhrendorf bei Erlangen. Wir planen, gestalten, entwickeln und veröffentlichen Websites von A bis Z und betreuen sie auf Wunsch weiter.
+> Konawiri Digital ist das Webdesign von Oune Konawiri (Ouneissou Konawiri), freier Webdesigner aus Möhrendorf bei Erlangen. Er plant, gestaltet, entwickelt und veröffentlicht Websites für Unternehmen, Selbstständige, Vereine und Privatpersonen von A bis Z und betreut sie auf Wunsch weiter. Kunden sprechen immer direkt mit ihm, in der Region Nürnberg, Fürth und Erlangen auch persönlich, deutschlandweit per Videocall.
 
 ## Angebot
 - Konzept & Strategie, Webdesign, Webentwicklung
@@ -15,7 +15,9 @@
 - Erstgespräch buchen: https://calendly.com/konawiridigital-info/30min
 
 ## Kontakt
+- Ansprechpartner: Oune Konawiri, Webdesigner
 - Website: https://www.konawiridigital.de/
+- Über mich: https://www.konawiridigital.de/#ueber-mich
 - E-Mail: info@konawiridigital.de
 
 ## Wichtige Seiten

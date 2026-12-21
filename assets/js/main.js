@@ -172,14 +172,14 @@
           if (res && res.ok) {
             form.reset();
             status.classList.add("is-ok");
-            status.textContent = "Danke! Eure Nachricht ist angekommen. Wir melden uns innerhalb von 24 Stunden.";
+            status.textContent = "Danke! Deine Nachricht ist angekommen. Ich melde mich innerhalb von 24 Stunden bei dir.";
           } else {
             throw new Error((res && res.error) || "Fehler");
           }
         })
         .catch(function () {
           status.classList.add("is-err");
-          status.innerHTML = 'Das hat leider nicht geklappt. Schreibt uns gern direkt an <a href="mailto:info@konawiridigital.de">info@konawiridigital.de</a>.';
+          status.innerHTML = 'Das hat leider nicht geklappt. Schreib mir gern direkt an <a href="mailto:info@konawiridigital.de">info@konawiridigital.de</a>.';
         })
         .finally(function () { btn.disabled = false; });
     });
