@@ -1452,3 +1452,6 @@ img.a-scene { object-position: 70% 40%; }
 .b-copy { z-index: 2; }
 .b-team img { display: block; width: 100%; height: auto; aspect-ratio: 12 / 13; object-fit: cover; object-position: 50% 20%; transition: transform .8s var(--ease); }
 @media (max-width: 720px) { img.a-scene { opacity: 1; } .a-hero::before { background: rgba(246,247,251,.86); } }
+/* Konzeptvorschauen: nur die Startansicht, kein Durchscrollen */
+.mA, .mB, .mC { animation: none !important; transform: none !important; }
+.work:hover .mA, .work:hover .mB, .work:hover .mC { transform: none !important; }
