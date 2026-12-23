@@ -1440,3 +1440,15 @@ body.is-loading .wa-fab, .nav-open .wa-fab { opacity: 0; pointer-events: none; }
 /* Hero: ruhige Fläche hinter Überschrift und Text */
 .hero__content { position: relative; z-index: 2; }
 .hero__content::before { content: ""; position: absolute; inset: -12% -14%; z-index: -1; pointer-events: none; background: radial-gradient(closest-side, rgba(var(--bg-rgb), .94) 55%, rgba(var(--bg-rgb), 0) 100%); }
+
+/* Konzeptvorschauen: echte Fotos */
+img.a-scene, img.b-scene { object-fit: cover; display: block; }
+img.a-scene { object-position: 70% 40%; }
+.a-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, #f6f7fb 0%, rgba(246,247,251,.96) 38%, rgba(246,247,251,.55) 58%, rgba(246,247,251,0) 78%); }
+.a-copy, .a-side { z-index: 2; }
+.a-cards .a-photo { background: linear-gradient(180deg, rgba(10,12,30,0) 35%, rgba(10,12,30,.88)), var(--img) center / cover; }
+.a-cards .a-photo .a-ic { display: none; }
+.b-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(20,20,22,.55), rgba(20,20,22,.62)); }
+.b-copy { z-index: 2; }
+.b-team img { display: block; width: 100%; height: auto; aspect-ratio: 12 / 13; object-fit: cover; object-position: 50% 20%; transition: transform .8s var(--ease); }
+@media (max-width: 720px) { img.a-scene { opacity: 1; } .a-hero::before { background: rgba(246,247,251,.86); } }
