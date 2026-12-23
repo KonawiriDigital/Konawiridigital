@@ -1474,3 +1474,8 @@ img.a-scene { object-position: 70% 40%; }
 .aud__art--photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
 .aud:has(.aud__art--photo)::after { background: linear-gradient(to top, rgba(var(--bg2-rgb), .98) 26%, rgba(var(--bg2-rgb), .55) 52%, rgba(var(--bg2-rgb), 0) 78%); }
 .mB .b-sec { display: none; }
+.mB .b-serv { display: none; }
+.mB { display: flex; flex-direction: column; min-height: 100%; }
+.mB .b-hero { flex: 1; }
+.mB .b-digital { display: none; }
+.mB { height: 100%; }
