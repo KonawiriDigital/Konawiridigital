@@ -1464,3 +1464,9 @@ img.a-scene { object-position: 70% 40%; }
 .c-person em i { width: 6px; height: 6px; border-radius: 50%; background: var(--g); animation: aPulse 2s infinite; }
 @media (max-width: 720px) { .c-person { left: 6%; bottom: 4%; } }
 @media (prefers-reduced-motion: reduce) { .c-person, .c-person em i { animation: none; } }
+
+.a-side { gap: 8px; padding: 10px 8px; }
+.a-side i { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 7px; background: #eeecff; color: var(--ind); transition: background .3s, color .3s; }
+.a-side i svg { width: 14px; height: 14px; }
+.a-side .a-wa { background: #e3f8ea; color: #1aa153; }
+.work:hover .a-side i:first-child { background: var(--ind); color: #fff; }
