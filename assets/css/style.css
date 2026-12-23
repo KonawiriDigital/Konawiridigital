@@ -1455,3 +1455,12 @@ img.a-scene { object-position: 70% 40%; }
 /* Konzeptvorschauen: nur die Startansicht, kein Durchscrollen */
 .mA, .mB, .mC { animation: none !important; transform: none !important; }
 .work:hover .mA, .work:hover .mB, .work:hover .mC { transform: none !important; }
+
+.c-person { position: absolute; z-index: 3; left: 47%; bottom: 7%; display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 14px; background: rgba(16,26,21,.82); backdrop-filter: blur(10px); border: 1px solid rgba(111,191,147,.35); box-shadow: 0 18px 40px -16px rgba(0,0,0,.8); animation: cFloat 7s var(--ease-io) infinite reverse; }
+.c-person img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 2px solid var(--g); }
+.c-person b { display: block; font-family: var(--font-head); font-size: 12px; color: #eef3ef; }
+.c-person small { display: block; font-size: 9px; color: #a9b6ad; }
+.c-person em { display: flex; align-items: center; gap: 5px; font-style: normal; font-size: 8.5px; color: var(--g); margin-top: 3px; }
+.c-person em i { width: 6px; height: 6px; border-radius: 50%; background: var(--g); animation: aPulse 2s infinite; }
+@media (max-width: 720px) { .c-person { left: 6%; bottom: 4%; } }
+@media (prefers-reduced-motion: reduce) { .c-person, .c-person em i { animation: none; } }
