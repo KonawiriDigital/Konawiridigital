@@ -1,0 +1,1 @@
+if(matchMedia('(pointer: coarse)').matches)document.body.classList.add('touch');addEventListener('touchstart',function(){document.body.classList.add('touch')},{once:true,passive:true});

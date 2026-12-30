@@ -5,6 +5,7 @@
 ## Angebot
 - Konzept & Strategie, Webdesign, Webentwicklung
 - Technisches SEO, mobile Optimierung, strukturierte Daten
+- Virtuelle 3D-Rundgänge aus Grundriss und Fotos: Link, Videos und Datei für die Website
 - Domain, Hosting (EU), SSL, Livegang
 - Wartung, Updates, Backups, laufende Anpassungen
 
@@ -22,6 +23,7 @@
 
 ## Wichtige Seiten
 - [Website erstellen lassen](https://www.konawiridigital.de/website-erstellen-lassen/)
+- [Virtueller Rundgang](https://www.konawiridigital.de/virtueller-rundgang/)
 - [Website im Abo](https://www.konawiridigital.de/website-abo/)
 - [Website-Relaunch](https://www.konawiridigital.de/website-relaunch/)
 - [Website-Betreuung](https://www.konawiridigital.de/website-betreuung/)
